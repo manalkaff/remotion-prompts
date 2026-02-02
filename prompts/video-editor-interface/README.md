@@ -7,7 +7,7 @@ Create a canvas-based video editing interface that leverages the Remotion skill 
 ```
 Please add a Claude Code Skill along with an interface for video animation.
 
-I want you to create an app that very simply allows us to use the Remotion skill, read more here: npx skills add remotion-dev/remotion
+I want you to create an app that very simply allows us to use the Remotion skill, read more here: npx skills add remotion-dev/skills
 
 And after you create this skill you will then be able to ask you to edit a video in a canvas.
 
@@ -28,7 +28,7 @@ This prompt was designed for use with [Vibe Code](https://vibecode.dev), a brows
 
 1. Ensure you have the Remotion skill installed:
    ```bash
-   npx skills add remotion-dev/remotion
+   npx skills add remotion-dev/skills
    ```
 
 2. This prompt will guide Claude to:

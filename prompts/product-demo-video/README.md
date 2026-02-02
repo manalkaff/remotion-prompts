@@ -21,7 +21,7 @@ This prompt was used by [@Shpigford](https://x.com/Shpigford) to create a full p
 
 2. Ensure you have the Remotion skill installed:
    ```bash
-   npx skills add remotion-dev/remotion
+   npx skills add remotion-dev/skills
    ```
 
 3. Optionally set up ElevenLabs MCP server for voiceover and music generation

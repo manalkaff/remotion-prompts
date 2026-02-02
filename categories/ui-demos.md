@@ -4,6 +4,21 @@ Prompts for creating product demonstrations and UI showcases.
 
 ## Prompts in this category
 
+### [Transparent Video Overlay](../prompts/transparent-video-overlay/)
+Create call-to-action overlays with transparent backgrounds for compositing over videos.
+
+**Key features:**
+- Transparent ProRes output with alpha channel
+- Web scraping for live data (subscriber counts, etc.)
+- Lower third animations
+- Interactive button states with spring physics
+- Slide in/out animations
+- Ease-out and bounce effects
+
+**Author:** [@Remotion](https://x.com/Remotion)
+
+---
+
 ### [Product Demo Video](../prompts/product-demo-video/)
 Generate full product demo videos using your existing codebase and UI components.
 
@@ -27,6 +42,10 @@ Generate full product demo videos using your existing codebase and UI components
 - Sales demonstrations
 - Investor pitches
 - Tutorial videos
+- Call-to-action overlays
+- Subscribe/follow prompts
+- Live stream graphics
+- Video ads with CTAs
 
 ## Typical Workflow
 

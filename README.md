@@ -25,6 +25,8 @@ This repository collects high-quality prompts that leverage the Remotion skill i
 |------|-------------|----------|--------|------|
 | [News Screenshot Animation](prompts/news-screenshot-animation/) | Animates a news screenshot with OCR, subtle zoom, 3D rotation, blur effects, and highlighted text | Image Animation | [@Remotion](https://x.com/Remotion) | [Tweet](https://x.com/Remotion/status/2017915342022979923) |
 | [Arabic News Animation](prompts/arabic-news-animation/) | Similar to News Screenshot Animation but optimized for Arabic text with structured parameters | Image Animation | [@Abdullah4AI](https://x.com/Abdullah4AI) | [Tweet](https://x.com/Abdullah4AI/status/2017934500773101973) |
+| [Maps Animation](prompts/maps-animation/) | Create dynamic map animations with camera movements, 3D buildings, and data overlays using Mapbox | Image Animation | [@JNYBGR](https://x.com/JNYBGR) | [Tweet](https://x.com/JNYBGR/status/1882959335847657892) |
+| [Transparent Video Overlay](prompts/transparent-video-overlay/) | Create call-to-action overlays with transparent backgrounds for compositing over videos | UI Demos | [@Remotion](https://x.com/Remotion) | [Tweet](https://x.com/Remotion/status/2020677844044734695) |
 | [Video Editor Interface](prompts/video-editor-interface/) | Create a canvas-based video editing interface using the Remotion skill | Tools & Workflows | [@rileybrown](https://x.com/rileybrown) | [Tweet](https://x.com/rileybrown/status/2014812672962003025) |
 | [Product Demo Video](prompts/product-demo-video/) | Generate full product demo videos using your existing codebase and UI components | UI Demos | [@Shpigford](https://x.com/Shpigford) | [Tweet](https://x.com/Shpigford/status/2015250030815584647) |
 

@@ -28,7 +28,7 @@ Before using this prompt:
 
 1. Ensure you have the Remotion skill installed:
    ```bash
-   npx skills add remotion-dev/remotion
+   npx skills add remotion-dev/skills
    ```
 
 2. Create a new Remotion project:

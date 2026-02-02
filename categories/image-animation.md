@@ -32,6 +32,21 @@ Similar to News Screenshot Animation but optimized for Arabic text with structur
 
 ---
 
+### [Maps Animation](../prompts/maps-animation/)
+Create dynamic map animations with camera movements, 3D buildings, and data overlays using Mapbox.
+
+**Key features:**
+- Mapbox integration for high-quality maps
+- 360-degree camera rotation
+- Zoom and fly transitions between locations
+- 3D building rendering
+- Lower third data overlays
+- Geographic storytelling
+
+**Author:** [@JNYBGR](https://x.com/JNYBGR)
+
+---
+
 ## Common Use Cases
 
 - News and media content
@@ -40,6 +55,9 @@ Similar to News Screenshot Animation but optimized for Arabic text with structur
 - Infographics
 - Article highlights
 - Quote animations
+- Travel and location showcases
+- Geographic data visualization
+- Real estate and venue tours
 
 ## Typical Effects
 
@@ -48,6 +66,9 @@ Similar to News Screenshot Animation but optimized for Arabic text with structur
 - **Blur**: Reveal effects with blur transitions
 - **Highlighting**: Emphasize key text or elements
 - **OCR**: Automatic text detection for precise positioning
+- **Camera movements**: Cinematic fly-throughs and orbits
+- **3D rendering**: Buildings, terrain, and geographic features
+- **Data overlays**: Lower thirds, labels, and statistics
 
 ## Getting Started
 
